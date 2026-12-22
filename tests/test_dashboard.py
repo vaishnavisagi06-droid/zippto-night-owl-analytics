@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from dashboard.utils.data import (filter_orders, filtered_city_table, headline_metrics, load_order_economics,
-                                  load_reports, load_store_calendar, customer_behavior)
+                                  load_reports, load_store_calendar, load_quality_detail, customer_behavior)
 
 
 def default_filters():
@@ -58,6 +58,28 @@ class DashboardDataTests(unittest.TestCase):
         self.assertLess(len(filter_orders(self.orders, treatment)), len(self.filtered))
         self.assertLess(len(filter_orders(self.orders, week1)), len(self.filtered))
         self.assertEqual(len(filter_orders(self.orders, narrow_dates)), len(filter_orders(self.orders, week1)))
+
+    def test_quality_summary_matches_row_disposition_and_cloud_config_is_at_repo_root(self):
+        import duckdb
+        quality = load_quality_detail()
+        connection = duckdb.connect(database=":memory:")
+        try:
+            expected = connection.execute(
+                """
+                SELECT
+                    COUNT(*) FILTER (WHERE ends_with(COALESCE(created_at_original, ''), 'Z')),
+                    COUNT(*) FILTER (WHERE timestamp_provenance = 'ASSUMED_IST_APP_NAIVE'),
+                    COUNT(*) FILTER (WHERE trim(COALESCE(city_original, '')) <> trim(COALESCE(city_normalized, ''))),
+                    COUNT(*)
+                FROM read_csv(?, header=true, all_varchar=true)
+                """,
+                [str(ROOT / "data/processed/row_disposition.csv")],
+            ).fetchone()
+        finally:
+            connection.close()
+        self.assertEqual(tuple(quality.values()), tuple(map(int, expected)))
+        self.assertTrue((ROOT / ".streamlit/config.toml").is_file())
+        self.assertFalse((ROOT / "dashboard/.streamlit/config.toml").exists())
 
     def test_experiment_values_and_all_assigned_customer_rows_are_preserved(self):
         exp = self.reports["experiment"].set_index("metric")

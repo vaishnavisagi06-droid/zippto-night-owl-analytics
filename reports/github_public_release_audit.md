@@ -21,7 +21,7 @@ The following are included in the local release commit under the project owner's
 - `dashboard/components/__init__.py`, `dashboard/components/charts.py`, `dashboard/components/night_network.py`, `dashboard/components/ui.py`
 - `dashboard/pages/__init__.py`, `dashboard/pages/city_performance.py`, `dashboard/pages/customer_behaviour.py`, `dashboard/pages/data_quality.py`, `dashboard/pages/experiment_analysis.py`, `dashboard/pages/night_network.py`, `dashboard/pages/overview.py`, `dashboard/pages/unit_economics.py`
 - `dashboard/styles/main.css`, `dashboard/utils/__init__.py`, `dashboard/utils/data.py`, `dashboard/utils/filters.py`, `dashboard/utils/formatting.py`
-- `dashboard/.streamlit/config.toml` (theme and app settings only; no secrets found)
+- `.streamlit/config.toml` (theme and app settings only; no secrets found)
 - `dashboard/THIRD_PARTY_NOTICES.md`
 - `scripts/clean_pipeline.py`
 - `sql/schema.sql`, `sql/business_questions.sql`, `sql/validation.sql`

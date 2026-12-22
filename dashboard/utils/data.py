@@ -62,16 +62,28 @@ def load_store_calendar() -> pd.DataFrame:
 
 @st.cache_data(show_spinner=False)
 def load_quality_detail() -> dict[str, int]:
-    dispositions = pd.read_csv(ROOT / "data/processed/row_disposition.csv", dtype="string")
-    provenance = dispositions["timestamp_provenance"].fillna("")
-    original = dispositions["created_at_original"].fillna("")
-    city_changed = dispositions["city_original"].fillna("").str.strip() != dispositions["city_normalized"].fillna("").str.strip()
-    return {
-        "utc_z_rows": int(original.str.endswith("Z").sum()),
-        "assumed_ist_naive_rows": int(provenance.eq("ASSUMED_IST_APP_NAIVE").sum()),
-        "city_values_normalized": int(city_changed.sum()),
-        "source_rows": int(len(dispositions)),
-    }
+    # Project only the four columns used by this summary from the 80 MB file.
+    # DuckDB streams the aggregate without materializing every row as Python
+    # strings, which reduces first-load memory on Community Cloud.
+    source = ROOT / "data/processed/row_disposition.csv"
+    connection = duckdb.connect(database=":memory:")
+    try:
+        row = connection.execute(
+            """
+            SELECT
+                COUNT(*) FILTER (WHERE ends_with(COALESCE(created_at_original, ''), 'Z')) AS utc_z_rows,
+                COUNT(*) FILTER (WHERE timestamp_provenance = 'ASSUMED_IST_APP_NAIVE') AS assumed_ist_naive_rows,
+                COUNT(*) FILTER (
+                    WHERE trim(COALESCE(city_original, '')) <> trim(COALESCE(city_normalized, ''))
+                ) AS city_values_normalized,
+                COUNT(*) AS source_rows
+            FROM read_csv(?, header = true, all_varchar = true)
+            """,
+            [str(source)],
+        ).fetchone()
+    finally:
+        connection.close()
+    return dict(zip(("utc_z_rows", "assumed_ist_naive_rows", "city_values_normalized", "source_rows"), map(int, row)))
 
 
 def _question(answer: pd.DataFrame, n: int) -> pd.Series:
@@ -156,7 +168,7 @@ def filtered_city_table(frame: pd.DataFrame, calendar: pd.DataFrame, selected_ci
     return pd.DataFrame(rows)
 
 
-@st.cache_data(show_spinner="Building customer behaviour views from cleaned orders…")
+@st.cache_data(show_spinner="Building customer behaviour views from cleaned orders…", max_entries=4)
 def customer_behavior(filters: dict) -> dict[str, pd.DataFrame]:
     orders = filter_orders(load_order_economics(), filters)
     customers = load_customer_dimensions()

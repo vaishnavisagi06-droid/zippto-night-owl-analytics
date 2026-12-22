@@ -43,6 +43,7 @@ flowchart LR
 | `dashboard/pages/` | Executive Overview, Night Network, Unit Economics, City Intelligence, Experiment Lab, Customer Behaviour and Data Quality |
 | `dashboard/components/` | Reusable charts, UI and interactive 3D Night Network component |
 | `dashboard/utils/` | Data loading, filters and formatting shared across pages |
+| `.streamlit/config.toml` | Repository-wide Streamlit theme and server configuration |
 | `scripts/clean_pipeline.py` | Data cleaning and row-level disposition pipeline |
 | `sql/schema.sql` | DuckDB source registrations and analytical views |
 | `sql/business_questions.sql` | Executable SQL for the business questions |
@@ -134,7 +135,7 @@ Tests read the included source data and validated outputs. They can be run direc
 
 ## Deployment
 
-The dashboard entry point is `dashboard/app.py`; a Streamlit Community Cloud deployment would use that path. The project loads data from repository-relative `data/` and `reports/` paths. The Night Network loads Three.js from jsDelivr, so browser access to that CDN is required. Do not add secrets to the repository; use the deployment platform's secret store for any future credentials.
+The dashboard entry point is `dashboard/app.py`; use that path in Streamlit Community Cloud. Choose Python 3.12 in Advanced settings. Community Cloud reads the repository-wide `.streamlit/config.toml`; the app resolves data through repository-relative paths. The Night Network loads Three.js from jsDelivr, so browser access to that CDN is required. No secrets are needed. If credentials are added for a future feature, use the deployment platform's secret store.
 
 ## Known limitations
 
