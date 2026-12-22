@@ -1,0 +1,139 @@
+{
+  "run_at_utc": "2026-12-22T08:47:58.249682+00:00",
+  "experiment_period": "[2026-09-28, 2026-11-23) IST",
+  "treatment_group": "free_delivery",
+  "control_group": "control",
+  "assigned_users": 42000,
+  "bootstrap_replicates": 10000,
+  "primary_bootstrap_seed": 20261222,
+  "weekly_bootstrap_seed": 20261223,
+  "assignment_integrity": {
+    "assignment_rows": 42000,
+    "unique_assigned_users": 42000,
+    "duplicate_assignment_ids": 0,
+    "treatment_users": 21098,
+    "control_users": 20902,
+    "assignment_dates": [
+      "2026-09-28"
+    ],
+    "customers_without_assignment": 0,
+    "unmatched_assignment_customers": 0,
+    "max_abs_smd": 0.03058431505643359,
+    "smd_imbalance_threshold": 0.1,
+    "any_baseline_imbalance_flagged": false
+  },
+  "baseline_balance": [
+    {
+      "characteristic": "account tenure at assignment (days)",
+      "treatment_mean": 253.61716750402883,
+      "control_mean": 256.56879724428285,
+      "smd_treatment_minus_control": -0.02554993072266113,
+      "absolute_smd": 0.02554993072266113,
+      "imbalance_flag_abs_smd_ge_0_10": false
+    },
+    {
+      "characteristic": "customer city = Bengaluru",
+      "treatment_mean": 0.34387145701014316,
+      "control_mean": 0.340589417280643,
+      "smd_treatment_minus_control": 0.006917516901988538,
+      "absolute_smd": 0.006917516901988538,
+      "imbalance_flag_abs_smd_ge_0_10": false
+    },
+    {
+      "characteristic": "customer city = Gurugram",
+      "treatment_mean": 0.1767466110531804,
+      "control_mean": 0.18170509999043155,
+      "smd_treatment_minus_control": -0.012928443968978484,
+      "absolute_smd": 0.012928443968978484,
+      "imbalance_flag_abs_smd_ge_0_10": false
+    },
+    {
+      "characteristic": "customer city = Hyderabad",
+      "treatment_mean": 0.17665181533794672,
+      "control_mean": 0.17849966510381782,
+      "smd_treatment_minus_control": -0.004835352672152506,
+      "absolute_smd": 0.004835352672152506,
+      "imbalance_flag_abs_smd_ge_0_10": false
+    },
+    {
+      "characteristic": "customer city = Mumbai",
+      "treatment_mean": 0.3027301165987297,
+      "control_mean": 0.2992058176251077,
+      "smd_treatment_minus_control": 0.007683644660491041,
+      "absolute_smd": 0.007683644660491041,
+      "imbalance_flag_abs_smd_ge_0_10": false
+    },
+    {
+      "characteristic": "pre-launch any delivered order",
+      "treatment_mean": 0.8681865579675798,
+      "control_mean": 0.8576691225720027,
+      "smd_treatment_minus_control": 0.03058431505643359,
+      "absolute_smd": 0.03058431505643359,
+      "imbalance_flag_abs_smd_ge_0_10": false
+    },
+    {
+      "characteristic": "pre-launch delivered orders per assigned user",
+      "treatment_mean": 3.40757417764717,
+      "control_mean": 3.4141230504257964,
+      "smd_treatment_minus_control": -0.002149467801319628,
+      "absolute_smd": 0.002149467801319628,
+      "imbalance_flag_abs_smd_ge_0_10": false
+    },
+    {
+      "characteristic": "pre-launch gross GMV per assigned user (INR)",
+      "treatment_mean": 1961.779444971087,
+      "control_mean": 1972.910631996938,
+      "smd_treatment_minus_control": -0.006073728251828514,
+      "absolute_smd": 0.006073728251828514,
+      "imbalance_flag_abs_smd_ge_0_10": false
+    },
+    {
+      "characteristic": "pre-launch night delivered orders per assigned user",
+      "treatment_mean": 0.0,
+      "control_mean": 0.0,
+      "smd_treatment_minus_control": null,
+      "absolute_smd": null,
+      "imbalance_flag_abs_smd_ge_0_10": false
+    }
+  ],
+  "randomization_validity_note": "Assignment labels and observed covariate balance checked; allocation mechanism/exposure compliance not present in supplied data.",
+  "input_and_code_sha256": {
+    "data/raw/experiment_assignment.csv": "93f293de82d980d78f0d2a9793a25604db3c3939819ba5575467c3433e50a721",
+    "data/raw/customers.csv": "27f8a912c85715843d158ba13d9fd1bff4f69c5de262e88b216a5da3da02323a",
+    "data/processed/orders_clean.csv": "9afa27bbab7206dbab75c4184c0076de32eb35a6fe935558f14a868344649016",
+    "data/processed/refund_linkage.csv": "ad112ae5eac6b11de43370336e62c7c4702f8a6a94843adcbf74033179ba9164",
+    "data/processed/store_night_calendar.csv": "8465e09ddb735bf1b73cdeb3dfcac7b21b30e9ec44005764721c6c57521a28dc",
+    "data/raw/cost_sheet.json": "fc6edd8559a59e517c8d1db386a632f9e3e6b2519b9c3c671a541ebe90a920e7",
+    "data/raw/cost_rider_by_hour.csv": "4f8ba6517b8b0ee5b9c973fd2251528237cc6de68f49ccd79a35f2b010ec9340",
+    "src/experimentation/randomization.py": "40e0b8fd6068607180b66144b93d3af1f541ee8d2fd268fc90b3416bad5e7a37",
+    "src/experimentation/metrics.py": "a403f22dbd4fd073cb39eef704d9b96d55104a721a206c77f5f9e250dbc01c91",
+    "src/experimentation/statistical_tests.py": "a63247c615298b64879475a7baad58ac16b929c5d5beb8927b910dad2c50cd88",
+    "src/experimentation/bootstrap.py": "07958d84307d729dc9ddcdfa88e0907e6c1c862b6dc31eee0501baefa0b2de1b",
+    "src/experimentation/novelty_analysis.py": "dbd9562132fc82adf553d09a4f34bafe9b2752f626c7879ab7bcfda196808e6d",
+    "src/experimentation/experiment_pipeline.py": "fbbdb34de643c2e44223121b6e33ba369857cf077f10262af7e248575e47d1d9"
+  },
+  "outputs": [
+    "reports/experiment_analysis.md",
+    "reports/experiment_metrics.csv",
+    "reports/experiment_weekly.csv",
+    "reports/experiment_randomization.csv",
+    "reports/experiment_visuals/contribution-margin-comparison.png",
+    "reports/experiment_visuals/conversion-confidence-intervals.png",
+    "reports/experiment_visuals/novelty-effect-analysis.png",
+    "reports/experiment_visuals/orders-per-user-confidence-intervals.png",
+    "reports/experiment_visuals/treatment-control-comparison.png",
+    "reports/experiment_visuals/weekly-treatment-lift.png"
+  ],
+  "output_sha256": {
+    "reports/experiment_analysis.md": "44943a49c9f4c2d402e9087388d59d27bf034e802f987909495687cd46fd5434",
+    "reports/experiment_metrics.csv": "1ccfd42c5afe6ef3675378ff7b186dd534375943b978830f69c09bf930827659",
+    "reports/experiment_weekly.csv": "9877032f4c97fc88055a917b0de910c6149cd8427963091c97db9de2bce589c2",
+    "reports/experiment_randomization.csv": "961367b45d937a0444a56eb4e3dacaeb2a04be92e2cb3bb70cebd508692fddc7",
+    "reports/experiment_visuals/contribution-margin-comparison.png": "c41b99cd400d3dcd8a983f0928d8ac77910640c0bc2e336ae291bca0c306d8ba",
+    "reports/experiment_visuals/conversion-confidence-intervals.png": "0bd9e715a94e0ac8c28001f7e3678b9f67500506d9e71ba99716becaa2b391d5",
+    "reports/experiment_visuals/novelty-effect-analysis.png": "2ca5b3bde2a3b9c1438869335938518c105a577d263fee2081a526b4b4c4ba44",
+    "reports/experiment_visuals/orders-per-user-confidence-intervals.png": "5afa90c52fa32c4598a5e0cd8f8d6cc8d2b07add37f596fda04754920b996806",
+    "reports/experiment_visuals/treatment-control-comparison.png": "73ff1e56d62d23a05e6f8152dd17975a7a6a15d1de0647575fa04b75ebb67366",
+    "reports/experiment_visuals/weekly-treatment-lift.png": "deb6fb4484319a54fc5c2571f9b1600e55c33052b02530f2be623a59dbbefbcc"
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "executed_at_utc": "2026-12-22T08:21:21.112480+00:00",
+  "duckdb_version": "2.0.1",
+  "python_version": "3.12.0 (v3.12.0:0fb18b02c8, Oct  2 2023, 09:45:56) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "root": ".",
+  "cleaning_pipeline_summary": {
+    "raw_order_rows": 340249,
+    "clean_rows_written": 335647,
+    "disposition_counts": {
+      "included": 335647,
+      "excluded_test": 917,
+      "duplicate_copy_removed": 3685
+    },
+    "duplicate_order_id_groups": 3702,
+    "duplicate_groups_excluded_as_test": 17,
+    "duplicate_groups_after_normalization": {
+      "resolved_same_event": 3685
+    },
+    "refund_rows": 10128,
+    "refund_distinct_ids": 10005,
+    "refund_parent_rows_matched": 10128,
+    "refund_duplicate_id_groups": 123,
+    "refund_duplicate_group_classes": {
+      "exact_duplicate_refund_record": 42,
+      "normalized_same_refund_event": 81
+    },
+    "unresolved_conflict_groups": 0,
+    "unresolved_refund_conflict_groups": 0,
+    "non_test_event_timestamps_outside_window": 36,
+    "non_test_cohort_timestamps_outside_window": 0,
+    "reporting_window_ist": "[2026-08-03 00:00 IST, 2026-11-23 00:00 IST)",
+    "since_launch_ist": "[2026-09-28 00:00 IST, 2026-11-23 00:00 IST)",
+    "store_night_calendar_rows": 896,
+    "zero_order_store_nights": 0,
+    "outputs": [
+      "orders_clean.csv",
+      "row_disposition.csv",
+      "refund_linkage.csv",
+      "refund_duplicate_review.csv",
+      "duplicate_group_review.csv",
+      "quarantined_conflicts.csv",
+      "store_night_calendar.csv"
+    ]
+  },
+  "sql_python_checks": [
+    {
+      "name": "Independent Python unit economics implementation",
+      "passed": true,
+      "detail": "business_metrics.py and unit_economics.py agree"
+    },
+    {
+      "name": "Independent Python city economics implementation",
+      "passed": true,
+      "detail": "night city contribution calculations agree"
+    },
+    {
+      "name": "Q1 delivered order count",
+      "passed": true,
+      "detail": "316981"
+    },
+    {
+      "name": "Q2 city net GMV",
+      "passed": true,
+      "detail": "all city totals agree within INR 0.001"
+    },
+    {
+      "name": "Q3 night share",
+      "passed": true,
+      "detail": "night/day counts and share agree"
+    },
+    {
+      "name": "Q4 night average GMV",
+      "passed": true,
+      "detail": "night: numerator, denominator, and average agree"
+    },
+    {
+      "name": "Q4 day average GMV",
+      "passed": true,
+      "detail": "day: numerator, denominator, and average agree"
+    },
+    {
+      "name": "Q5 night on-time rate",
+      "passed": true,
+      "detail": "night: numerator, denominator, and rate agree"
+    },
+    {
+      "name": "Q5 day on-time rate",
+      "passed": true,
+      "detail": "day: numerator, denominator, and rate agree"
+    },
+    {
+      "name": "Q6 night contribution",
+      "passed": true,
+      "detail": "night: full-store-cost contribution and per-order result agree"
+    },
+    {
+      "name": "Q6 day contribution",
+      "passed": true,
+      "detail": "day: full-store-cost contribution and per-order result agree"
+    },
+    {
+      "name": "Q7 city night contribution",
+      "passed": true,
+      "detail": "city contribution numerators and per-order values agree"
+    },
+    {
+      "name": "Q8 repeat rate",
+      "passed": true,
+      "detail": "repeat numerator, denominator, and rate agree"
+    },
+    {
+      "name": "Q9 night refund rate",
+      "passed": true,
+      "detail": "night: refund numerator, GMV denominator, and rate agree"
+    },
+    {
+      "name": "Q9 day refund rate",
+      "passed": true,
+      "detail": "day: refund numerator, GMV denominator, and rate agree"
+    },
+    {
+      "name": "Q10 duplicate rows removed",
+      "passed": true,
+      "detail": "3685"
+    },
+    {
+      "name": "Q11 raw UTC rows",
+      "passed": true,
+      "detail": "102224"
+    },
+    {
+      "name": "Q12 control denominator/rate",
+      "passed": true,
+      "detail": "control: assigned users, night orders, and per-user rate agree"
+    },
+    {
+      "name": "Q12 free_delivery denominator/rate",
+      "passed": true,
+      "detail": "free_delivery: assigned users, night orders, and per-user rate agree"
+    },
+    {
+      "name": "Q12 percentage lift",
+      "passed": true,
+      "detail": "percentage lift agrees"
+    },
+    {
+      "name": "Hourly economics SQL/Python",
+      "passed": true,
+      "detail": "24 hourly bins, including zero-order hours, agree within INR 0.01"
+    }
+  ],
+  "sql_validation_checks": [
+    {
+      "check_name": "all refund rows have delivered parents",
+      "passed": true,
+      "observed": "10128",
+      "expected": "10128"
+    },
+    {
+      "check_name": "all test rows excluded",
+      "passed": true,
+      "observed": "917",
+      "expected": "917 excluded; 0 retained"
+    },
+    {
+      "check_name": "calendar order counts reconcile",
+      "passed": true,
+      "observed": "29343",
+      "expected": "matches independent store/date recomputation"
+    },
+    {
+      "check_name": "city net GMV reconciles to overall net GMV",
+      "passed": true,
+      "observed": "95121024.41",
+      "expected": "95121024.41"
+    },
+    {
+      "check_name": "clean order IDs unique",
+      "passed": true,
+      "observed": "335647",
+      "expected": "335647"
+    },
+    {
+      "check_name": "clean rows equal included dispositions",
+      "passed": true,
+      "observed": "335647",
+      "expected": "335647"
+    },
+    {
+      "check_name": "duplicate copies resolve to included canonical rows",
+      "passed": true,
+      "observed": "3685",
+      "expected": "all canonical references valid"
+    },
+    {
+      "check_name": "experiment groups reconcile to assigned users",
+      "passed": true,
+      "observed": "42000",
+      "expected": "all assigned users in the two declared groups"
+    },
+    {
+      "check_name": "fixed store cost present for every store-night",
+      "passed": true,
+      "observed": "2060800.00",
+      "expected": "calendar rows × cost_sheet rate"
+    },
+    {
+      "check_name": "night and day reconcile to launch delivered population",
+      "passed": true,
+      "observed": "173726",
+      "expected": "173726"
+    },
+    {
+      "check_name": "no order/refund conflicts quarantined",
+      "passed": true,
+      "observed": "0",
+      "expected": "0"
+    },
+    {
+      "check_name": "raw rows reconcile to one disposition each",
+      "passed": true,
+      "observed": "340249",
+      "expected": "340249"
+    },
+    {
+      "check_name": "refund events represented once in clean output",
+      "passed": true,
+      "observed": "10005",
+      "expected": "10005"
+    },
+    {
+      "check_name": "refund signed GMV reconciles after repeat-copy removal",
+      "passed": true,
+      "observed": "-3374553.45",
+      "expected": "-3374553.4499999923"
+    },
+    {
+      "check_name": "store-night calendar is complete",
+      "passed": true,
+      "observed": "896",
+      "expected": "896"
+    }
+  ],
+  "input_and_code_sha256": {
+    "data/processed/orders_clean.csv": "9afa27bbab7206dbab75c4184c0076de32eb35a6fe935558f14a868344649016",
+    "data/processed/refund_linkage.csv": "ad112ae5eac6b11de43370336e62c7c4702f8a6a94843adcbf74033179ba9164",
+    "data/processed/store_night_calendar.csv": "8465e09ddb735bf1b73cdeb3dfcac7b21b30e9ec44005764721c6c57521a28dc",
+    "data/raw/cost_sheet.json": "fc6edd8559a59e517c8d1db386a632f9e3e6b2519b9c3c671a541ebe90a920e7",
+    "data/raw/cost_rider_by_hour.csv": "4f8ba6517b8b0ee5b9c973fd2251528237cc6de68f49ccd79a35f2b010ec9340",
+    "data/raw/experiment_assignment.csv": "93f293de82d980d78f0d2a9793a25604db3c3939819ba5575467c3433e50a721",
+    "data/raw/customers.csv": "27f8a912c85715843d158ba13d9fd1bff4f69c5de262e88b216a5da3da02323a",
+    "data/raw/orders.csv": "edc4f4fe34450a0651fdc2e34a60a2aca5d440c7de36e5461391f58b191b643a",
+    "sql/schema.sql": "c3d9f62914605dd6a868b1f913611be88a83c0078991cda4995a255b0f78bbe0",
+    "sql/business_questions.sql": "f574047fabc59a04c2de13a24746c4ab662208169edfd7c5f0fd8eeca6f48adb",
+    "sql/validation.sql": "538b352909d2106a2a670864319117805d6e591a5a6bd21c18da10ce178237a6",
+    "src/analytics/business_metrics.py": "6d692523e511270d84a4623dbdd03df6f657c6a970000de1ae857eeb27b756da",
+    "src/analytics/unit_economics.py": "b776cb1fd2d9200a92416f48f855eb715b54b7be64f0372e50a5865436189c41",
+    "src/analytics/run_analysis.py": "01b3a1ddcf24881878e5aacc2b5dd9ddda2f4bd79f6091942181890e05a877e9"
+  },
+  "financial_policy": "Refunds are linked once to parent-order cohort; signed refund GMV reduces net GMV and, once, the goods-margin component of recognized net revenue.",
+  "outputs": [
+    "reports/answer_table.csv",
+    "reports/answer_table.md",
+    "reports/city_economics.csv",
+    "reports/hourly_economics.csv"
+  ],
+  "output_sha256": {
+    "reports/answer_table.csv": "ff6a373608ad43f65604e593776c286f1e9adc8cc4ea322f1d0548ea4687936a",
+    "reports/answer_table.md": "fe094016ce380f6af125ef7e346bcf2ec1ad9ac32c81e623015b975d25572c10",
+    "reports/city_economics.csv": "661052fdff3506029d62c40d2849d925fe1a754011db61c4442eab114020db09",
+    "reports/hourly_economics.csv": "31a7d5e856ddebc8de424b4d3b8968fe0d96d57772f018e5b4aa261cc20b8a22"
+  }
+}

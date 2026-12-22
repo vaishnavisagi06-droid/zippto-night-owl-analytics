@@ -1,0 +1,39 @@
+{
+  "raw_order_rows": 340249,
+  "clean_rows_written": 335647,
+  "disposition_counts": {
+    "included": 335647,
+    "excluded_test": 917,
+    "duplicate_copy_removed": 3685
+  },
+  "duplicate_order_id_groups": 3702,
+  "duplicate_groups_excluded_as_test": 17,
+  "duplicate_groups_after_normalization": {
+    "resolved_same_event": 3685
+  },
+  "refund_rows": 10128,
+  "refund_distinct_ids": 10005,
+  "refund_parent_rows_matched": 10128,
+  "refund_duplicate_id_groups": 123,
+  "refund_duplicate_group_classes": {
+    "exact_duplicate_refund_record": 42,
+    "normalized_same_refund_event": 81
+  },
+  "unresolved_conflict_groups": 0,
+  "unresolved_refund_conflict_groups": 0,
+  "non_test_event_timestamps_outside_window": 36,
+  "non_test_cohort_timestamps_outside_window": 0,
+  "reporting_window_ist": "[2026-08-03 00:00 IST, 2026-11-23 00:00 IST)",
+  "since_launch_ist": "[2026-09-28 00:00 IST, 2026-11-23 00:00 IST)",
+  "store_night_calendar_rows": 896,
+  "zero_order_store_nights": 0,
+  "outputs": [
+    "orders_clean.csv",
+    "row_disposition.csv",
+    "refund_linkage.csv",
+    "refund_duplicate_review.csv",
+    "duplicate_group_review.csv",
+    "quarantined_conflicts.csv",
+    "store_night_calendar.csv"
+  ]
+}

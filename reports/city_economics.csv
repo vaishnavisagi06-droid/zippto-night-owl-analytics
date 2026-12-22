@@ -1,0 +1,5 @@
+rank_by_net_gmv,city,net_gmv_since_launch_inr,night_orders_since_launch,night_net_gmv_inr,night_recognized_net_revenue_inr,night_fixed_store_cost_inr,night_contribution_inr,night_contribution_per_order_inr
+1,Bengaluru,32123771.74,10070,4672821.09,1122497.14,515200.00,-47252.86,-4.69
+2,Mumbai,29164027.49,8973,4124152.04,987727.13,515200.00,-110717.87,-12.34
+3,Gurugram,17017372.66,5239,2402155.15,575513.10,515200.00,-280221.90,-53.49
+4,Hyderabad,16815852.52,5061,2362027.70,567464.58,515200.00,-276700.42,-54.67

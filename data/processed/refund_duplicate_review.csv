@@ -1,0 +1,247 @@
+refund_order_id,source_row_number,classification,normalized_business_signature_count,source_system,gmv,discount,delivery_fee,city_original,city_normalized,created_at_original,created_at_ist
+O0203718-R,1076,exact_duplicate_refund_record,1,app,-507.33,0.0,0.0,Mumbai,Mumbai,2026-10-17 00:22:28,2026-10-17T00:22:28+05:30
+O0203718-R,226149,exact_duplicate_refund_record,1,app,-507.33,0.0,0.0,Mumbai,Mumbai,2026-10-17 00:22:28,2026-10-17T00:22:28+05:30
+O0162446-R,2202,normalized_same_refund_event,1,app,-294.44,0.0,0.0,Hyd,Hyderabad,2026-09-28 21:52:25,2026-09-28T21:52:25+05:30
+O0162446-R,22844,normalized_same_refund_event,1,app,-294.44,0.0,0.0,Hyderabad,Hyderabad,2026-09-28 21:52:25,2026-09-28T21:52:25+05:30
+O0257390-R,3314,normalized_same_refund_event,1,legacy_pos,-344.39,0.0,0.0,Mumbai,Mumbai,2026-10-31T02:29:25Z,2026-10-31T07:59:25+05:30
+O0257390-R,230748,normalized_same_refund_event,1,app,-344.39,0.0,0.0,Mumbai,Mumbai,2026-10-31 07:59:25,2026-10-31T07:59:25+05:30
+O0098174-R,3623,exact_duplicate_refund_record,1,app,-178.15,0.0,0.0,Hyderabad,Hyderabad,2026-09-11 04:22:11,2026-09-11T04:22:11+05:30
+O0098174-R,42869,exact_duplicate_refund_record,1,app,-178.15,0.0,0.0,Hyderabad,Hyderabad,2026-09-11 04:22:11,2026-09-11T04:22:11+05:30
+O0160460-R,4180,normalized_same_refund_event,1,app,-272.84,0.0,0.0,Hyderabad,Hyderabad,2026-09-30 20:37:22,2026-09-30T20:37:22+05:30
+O0160460-R,240674,normalized_same_refund_event,1,legacy_pos,-272.84,0.0,0.0,Hyd,Hyderabad,2026-09-30T15:07:22Z,2026-09-30T20:37:22+05:30
+O0135890-R,6257,exact_duplicate_refund_record,1,app,-306.5,0.0,0.0,Bengaluru,Bengaluru,2026-09-27 19:38:24,2026-09-27T19:38:24+05:30
+O0135890-R,189191,exact_duplicate_refund_record,1,app,-306.5,0.0,0.0,Bengaluru,Bengaluru,2026-09-27 19:38:24,2026-09-27T19:38:24+05:30
+O0304976-R,7195,normalized_same_refund_event,1,legacy_pos,-461.35,0.0,0.0,Hyderabad,Hyderabad,2026-11-16T22:01:25Z,2026-11-17T03:31:25+05:30
+O0304976-R,211340,normalized_same_refund_event,1,app,-461.35,0.0,0.0,hyderabad ,Hyderabad,2026-11-17 03:31:25,2026-11-17T03:31:25+05:30
+O0279920-R,7302,exact_duplicate_refund_record,1,legacy_pos,-309.55,0.0,0.0,Mumbai,Mumbai,2026-11-08T02:35:57Z,2026-11-08T08:05:57+05:30
+O0279920-R,267574,exact_duplicate_refund_record,1,legacy_pos,-309.55,0.0,0.0,Mumbai,Mumbai,2026-11-08T02:35:57Z,2026-11-08T08:05:57+05:30
+O0155097-R,7857,normalized_same_refund_event,1,legacy_pos,-393.97,0.0,0.0,Bengaluru,Bengaluru,2026-10-04T17:28:03Z,2026-10-04T22:58:03+05:30
+O0155097-R,191687,normalized_same_refund_event,1,app,-393.97,0.0,0.0,Bengaluru,Bengaluru,2026-10-04 22:58:03,2026-10-04T22:58:03+05:30
+O0179242-R,9222,exact_duplicate_refund_record,1,app,-275.68,0.0,0.0,Gurugram,Gurugram,2026-10-07 02:12:28,2026-10-07T02:12:28+05:30
+O0179242-R,171631,exact_duplicate_refund_record,1,app,-275.68,0.0,0.0,Gurugram,Gurugram,2026-10-07 02:12:28,2026-10-07T02:12:28+05:30
+O0309324-R,10070,exact_duplicate_refund_record,1,app,-142.39,0.0,0.0,Gurugram,Gurugram,2026-11-18 22:51:05,2026-11-18T22:51:05+05:30
+O0309324-R,80062,exact_duplicate_refund_record,1,app,-142.39,0.0,0.0,Gurugram,Gurugram,2026-11-18 22:51:05,2026-11-18T22:51:05+05:30
+O0014829-R,10600,normalized_same_refund_event,1,app,-267.64,0.0,0.0,Hyd,Hyderabad,2026-08-09 18:21:17,2026-08-09T18:21:17+05:30
+O0014829-R,180387,normalized_same_refund_event,1,app,-267.64,0.0,0.0,hyderabad ,Hyderabad,2026-08-09 18:21:17,2026-08-09T18:21:17+05:30
+O0112591-R,10693,normalized_same_refund_event,1,app,-209.39,0.0,0.0,Mumbai,Mumbai,2026-09-14 19:18:37,2026-09-14T19:18:37+05:30
+O0112591-R,19289,normalized_same_refund_event,1,legacy_pos,-209.39,0.0,0.0,Mumbai,Mumbai,2026-09-14T13:48:37Z,2026-09-14T19:18:37+05:30
+O0198593-R,10892,normalized_same_refund_event,1,app,-175.35,0.0,0.0,Gurugram,Gurugram,2026-10-19 02:18:25,2026-10-19T02:18:25+05:30
+O0198593-R,112549,normalized_same_refund_event,1,legacy_pos,-175.35,0.0,0.0,Gurugram,Gurugram,2026-10-18T20:48:25Z,2026-10-19T02:18:25+05:30
+O0085669-R,14662,normalized_same_refund_event,1,legacy_pos,-149.15,0.0,0.0,Mumbai,Mumbai,2026-09-06T20:44:32Z,2026-09-07T02:14:32+05:30
+O0085669-R,74073,normalized_same_refund_event,1,app,-149.15,0.0,0.0,Mumbai,Mumbai,2026-09-07 02:14:32,2026-09-07T02:14:32+05:30
+O0245395-R,16124,exact_duplicate_refund_record,1,app,-635.37,0.0,0.0,Bengaluru,Bengaluru,2026-11-01 18:49:53,2026-11-01T18:49:53+05:30
+O0245395-R,219574,exact_duplicate_refund_record,1,app,-635.37,0.0,0.0,Bengaluru,Bengaluru,2026-11-01 18:49:53,2026-11-01T18:49:53+05:30
+O0077045-R,17489,normalized_same_refund_event,1,legacy_pos,-303.44,0.0,0.0,Bengaluru,Bengaluru,2026-09-03T17:07:53Z,2026-09-03T22:37:53+05:30
+O0077045-R,332379,normalized_same_refund_event,1,app,-303.44,0.0,0.0,Bengaluru,Bengaluru,2026-09-03 22:37:53,2026-09-03T22:37:53+05:30
+O0022243-R,24331,normalized_same_refund_event,1,app,-310.74,0.0,0.0,hyderabad ,Hyderabad,2026-08-16 17:04:44,2026-08-16T17:04:44+05:30
+O0022243-R,321030,normalized_same_refund_event,1,legacy_pos,-310.74,0.0,0.0,Hyd,Hyderabad,2026-08-16T11:34:44Z,2026-08-16T17:04:44+05:30
+O0235050-R,25437,exact_duplicate_refund_record,1,app,-82.03,0.0,0.0,mumbai,Mumbai,2026-10-24 06:42:51,2026-10-24T06:42:51+05:30
+O0235050-R,125472,exact_duplicate_refund_record,1,app,-82.03,0.0,0.0,mumbai,Mumbai,2026-10-24 06:42:51,2026-10-24T06:42:51+05:30
+O0013754-R,30634,normalized_same_refund_event,1,app,-267.86,0.0,0.0,mumbai,Mumbai,2026-08-05 19:47:59,2026-08-05T19:47:59+05:30
+O0013754-R,225798,normalized_same_refund_event,1,legacy_pos,-267.86,0.0,0.0,Bombay,Mumbai,2026-08-05T14:17:59Z,2026-08-05T19:47:59+05:30
+O0199893-R,31056,normalized_same_refund_event,1,app,-176.41,0.0,0.0,bengaluru ,Bengaluru,2026-10-15 01:47:31,2026-10-15T01:47:31+05:30
+O0199893-R,177490,normalized_same_refund_event,1,legacy_pos,-176.41,0.0,0.0,Bengaluru,Bengaluru,2026-10-14T20:17:31Z,2026-10-15T01:47:31+05:30
+O0245149-R,37895,normalized_same_refund_event,1,app,-456.84,0.0,0.0,hyderabad ,Hyderabad,2026-10-31 15:59:37,2026-10-31T15:59:37+05:30
+O0245149-R,86846,normalized_same_refund_event,1,app,-456.84,0.0,0.0,Hyd,Hyderabad,2026-10-31 15:59:37,2026-10-31T15:59:37+05:30
+O0252434-R,38030,normalized_same_refund_event,1,app,-216.29,0.0,0.0,Gurugram,Gurugram,2026-10-27 18:48:29,2026-10-27T18:48:29+05:30
+O0252434-R,140679,normalized_same_refund_event,1,app,-216.29,0.0,0.0,gurugram,Gurugram,2026-10-27 18:48:29,2026-10-27T18:48:29+05:30
+O0246524-R,40371,normalized_same_refund_event,1,app,-161.01,0.0,0.0,gurugram,Gurugram,2026-10-29 05:07:49,2026-10-29T05:07:49+05:30
+O0246524-R,75428,normalized_same_refund_event,1,app,-161.01,0.0,0.0,Gurugram,Gurugram,2026-10-29 05:07:49,2026-10-29T05:07:49+05:30
+O0151743-R,41433,normalized_same_refund_event,1,app,-114.42,0.0,0.0,BLR,Bengaluru,2026-09-29 02:10:02,2026-09-29T02:10:02+05:30
+O0151743-R,165936,normalized_same_refund_event,1,app,-114.42,0.0,0.0,bengaluru ,Bengaluru,2026-09-29 02:10:02,2026-09-29T02:10:02+05:30
+O0205531-R,43224,normalized_same_refund_event,1,app,-301.33,0.0,0.0,Gurugram,Gurugram,2026-10-14 23:02:22,2026-10-14T23:02:22+05:30
+O0205531-R,270252,normalized_same_refund_event,1,legacy_pos,-301.33,0.0,0.0,Gurugram,Gurugram,2026-10-14T17:32:22Z,2026-10-14T23:02:22+05:30
+O0252518-R,44107,normalized_same_refund_event,1,app,-230.8,0.0,0.0,bengaluru ,Bengaluru,2026-10-31 12:10:32,2026-10-31T12:10:32+05:30
+O0252518-R,81425,normalized_same_refund_event,1,app,-230.8,0.0,0.0,Bangalore,Bengaluru,2026-10-31 12:10:32,2026-10-31T12:10:32+05:30
+O0066345-R,46900,normalized_same_refund_event,1,app,-224.11,0.0,0.0,Bengaluru,Bengaluru,2026-08-31 03:41:56,2026-08-31T03:41:56+05:30
+O0066345-R,170958,normalized_same_refund_event,1,legacy_pos,-224.11,0.0,0.0,Bengaluru,Bengaluru,2026-08-30T22:11:56Z,2026-08-31T03:41:56+05:30
+O0103310-R,48587,exact_duplicate_refund_record,1,app,-200.11,0.0,0.0,Bengaluru,Bengaluru,2026-09-10 02:50:11,2026-09-10T02:50:11+05:30
+O0103310-R,274774,exact_duplicate_refund_record,1,app,-200.11,0.0,0.0,Bengaluru,Bengaluru,2026-09-10 02:50:11,2026-09-10T02:50:11+05:30
+O0280325-R,48991,normalized_same_refund_event,1,app,-242.54,0.0,0.0,hyderabad ,Hyderabad,2026-11-03 06:56:31,2026-11-03T06:56:31+05:30
+O0280325-R,76407,normalized_same_refund_event,1,app,-242.54,0.0,0.0,Hyderabad,Hyderabad,2026-11-03 06:56:31,2026-11-03T06:56:31+05:30
+O0275509-R,50344,normalized_same_refund_event,1,app,-1060.0,0.0,0.0,Mumbai,Mumbai,2026-11-05 00:49:50,2026-11-05T00:49:50+05:30
+O0275509-R,109744,normalized_same_refund_event,1,app,-1060.0,0.0,0.0,Bombay,Mumbai,2026-11-05 00:49:50,2026-11-05T00:49:50+05:30
+O0166204-R,50361,exact_duplicate_refund_record,1,app,-858.85,0.0,0.0,Mumbai,Mumbai,2026-09-28 06:32:54,2026-09-28T06:32:54+05:30
+O0166204-R,122491,exact_duplicate_refund_record,1,app,-858.85,0.0,0.0,Mumbai,Mumbai,2026-09-28 06:32:54,2026-09-28T06:32:54+05:30
+O0051917-R,51652,exact_duplicate_refund_record,1,app,-158.85,0.0,0.0,Bengaluru,Bengaluru,2026-08-18 23:41:57,2026-08-18T23:41:57+05:30
+O0051917-R,116737,exact_duplicate_refund_record,1,app,-158.85,0.0,0.0,Bengaluru,Bengaluru,2026-08-18 23:41:57,2026-08-18T23:41:57+05:30
+O0192642-R,55521,normalized_same_refund_event,1,app,-455.03,0.0,0.0,bengaluru ,Bengaluru,2026-10-13 05:45:36,2026-10-13T05:45:36+05:30
+O0192642-R,205237,normalized_same_refund_event,1,app,-455.03,0.0,0.0,Bengaluru,Bengaluru,2026-10-13 05:45:36,2026-10-13T05:45:36+05:30
+O0245487-R,55708,normalized_same_refund_event,1,legacy_pos,-261.13,0.0,0.0,Bangalore,Bengaluru,2026-10-29T12:22:21Z,2026-10-29T17:52:21+05:30
+O0245487-R,231013,normalized_same_refund_event,1,app,-261.13,0.0,0.0,Bengaluru,Bengaluru,2026-10-29 17:52:21,2026-10-29T17:52:21+05:30
+O0231656-R,56574,exact_duplicate_refund_record,1,app,-81.78,0.0,0.0,Bengaluru,Bengaluru,2026-10-24 15:08:19,2026-10-24T15:08:19+05:30
+O0231656-R,277903,exact_duplicate_refund_record,1,app,-81.78,0.0,0.0,Bengaluru,Bengaluru,2026-10-24 15:08:19,2026-10-24T15:08:19+05:30
+O0047712-R,58571,normalized_same_refund_event,1,legacy_pos,-97.59,0.0,0.0,Bangalore,Bengaluru,2026-08-21T17:11:07Z,2026-08-21T22:41:07+05:30
+O0047712-R,244803,normalized_same_refund_event,1,app,-97.59,0.0,0.0,Bengaluru,Bengaluru,2026-08-21 22:41:07,2026-08-21T22:41:07+05:30
+O0272956-R,61602,normalized_same_refund_event,1,legacy_pos,-162.01,0.0,0.0,Bengaluru,Bengaluru,2026-11-07T10:38:17Z,2026-11-07T16:08:17+05:30
+O0272956-R,339987,normalized_same_refund_event,1,app,-162.01,0.0,0.0,Bengaluru,Bengaluru,2026-11-07 16:08:17,2026-11-07T16:08:17+05:30
+O0216594-R,63580,exact_duplicate_refund_record,1,app,-225.82,0.0,0.0,Hyderabad,Hyderabad,2026-10-24 01:59:12,2026-10-24T01:59:12+05:30
+O0216594-R,115088,exact_duplicate_refund_record,1,app,-225.82,0.0,0.0,Hyderabad,Hyderabad,2026-10-24 01:59:12,2026-10-24T01:59:12+05:30
+O0303118-R,64401,normalized_same_refund_event,1,legacy_pos,-101.93,0.0,0.0,Mumbai,Mumbai,2026-11-15T00:51:21Z,2026-11-15T06:21:21+05:30
+O0303118-R,194416,normalized_same_refund_event,1,app,-101.93,0.0,0.0,Mumbai,Mumbai,2026-11-15 06:21:21,2026-11-15T06:21:21+05:30
+O0212264-R,64665,exact_duplicate_refund_record,1,app,-84.0,0.0,0.0,Mumbai,Mumbai,2026-10-16 06:23:15,2026-10-16T06:23:15+05:30
+O0212264-R,66215,exact_duplicate_refund_record,1,app,-84.0,0.0,0.0,Mumbai,Mumbai,2026-10-16 06:23:15,2026-10-16T06:23:15+05:30
+O0103849-R,66472,normalized_same_refund_event,1,legacy_pos,-263.15,0.0,0.0,Gurgaon,Gurugram,2026-09-10T20:49:10Z,2026-09-11T02:19:10+05:30
+O0103849-R,206424,normalized_same_refund_event,1,legacy_pos,-263.15,0.0,0.0,Gurugram,Gurugram,2026-09-10T20:49:10Z,2026-09-11T02:19:10+05:30
+O0145401-R,72428,normalized_same_refund_event,1,app,-449.76,0.0,0.0,Hyderabad,Hyderabad,2026-09-27 04:19:32,2026-09-27T04:19:32+05:30
+O0145401-R,100916,normalized_same_refund_event,1,legacy_pos,-449.76,0.0,0.0,Hyderabad,Hyderabad,2026-09-26T22:49:32Z,2026-09-27T04:19:32+05:30
+O0236845-R,75769,normalized_same_refund_event,1,legacy_pos,-176.47,0.0,0.0,Bengaluru,Bengaluru,2026-10-25T00:30:00Z,2026-10-25T06:00:00+05:30
+O0236845-R,227810,normalized_same_refund_event,1,legacy_pos,-176.47,0.0,0.0,bengaluru ,Bengaluru,2026-10-25T00:30:00Z,2026-10-25T06:00:00+05:30
+O0044981-R,77191,normalized_same_refund_event,1,app,-653.74,0.0,0.0,Gurugram,Gurugram,2026-08-22 16:13:13,2026-08-22T16:13:13+05:30
+O0044981-R,163403,normalized_same_refund_event,1,app,-653.74,0.0,0.0,gurugram,Gurugram,2026-08-22 16:13:13,2026-08-22T16:13:13+05:30
+O0014544-R,77476,exact_duplicate_refund_record,1,app,-545.79,0.0,0.0,Bengaluru,Bengaluru,2026-08-07 02:43:22,2026-08-07T02:43:22+05:30
+O0014544-R,243168,exact_duplicate_refund_record,1,app,-545.79,0.0,0.0,Bengaluru,Bengaluru,2026-08-07 02:43:22,2026-08-07T02:43:22+05:30
+O0151360-R,78748,normalized_same_refund_event,1,legacy_pos,-317.61,0.0,0.0,Bombay,Mumbai,2026-09-29T20:40:49Z,2026-09-30T02:10:49+05:30
+O0151360-R,222487,normalized_same_refund_event,1,app,-317.61,0.0,0.0,mumbai,Mumbai,2026-09-30 02:10:49,2026-09-30T02:10:49+05:30
+O0068388-R,82391,normalized_same_refund_event,1,app,-306.0,0.0,0.0,Bombay,Mumbai,2026-08-25 04:27:44,2026-08-25T04:27:44+05:30
+O0068388-R,281037,normalized_same_refund_event,1,app,-306.0,0.0,0.0,Mumbai,Mumbai,2026-08-25 04:27:44,2026-08-25T04:27:44+05:30
+O0250913-R,83945,normalized_same_refund_event,1,legacy_pos,-1089.12,0.0,0.0,Mumbai,Mumbai,2026-10-28T15:46:03Z,2026-10-28T21:16:03+05:30
+O0250913-R,151335,normalized_same_refund_event,1,app,-1089.12,0.0,0.0,Mumbai,Mumbai,2026-10-28 21:16:03,2026-10-28T21:16:03+05:30
+O0165969-R,84048,normalized_same_refund_event,1,app,-73.1,0.0,0.0,mumbai,Mumbai,2026-10-04 08:32:39,2026-10-04T08:32:39+05:30
+O0165969-R,154948,normalized_same_refund_event,1,legacy_pos,-73.1,0.0,0.0,Mumbai,Mumbai,2026-10-04T03:02:39Z,2026-10-04T08:32:39+05:30
+O0323902-R,85038,exact_duplicate_refund_record,1,app,-169.67,0.0,0.0,Hyderabad,Hyderabad,2026-11-17 09:26:42,2026-11-17T09:26:42+05:30
+O0323902-R,161791,exact_duplicate_refund_record,1,app,-169.67,0.0,0.0,Hyderabad,Hyderabad,2026-11-17 09:26:42,2026-11-17T09:26:42+05:30
+O0063100-R,85183,exact_duplicate_refund_record,1,app,-360.35,0.0,0.0,Bengaluru,Bengaluru,2026-08-30 23:19:39,2026-08-30T23:19:39+05:30
+O0063100-R,217863,exact_duplicate_refund_record,1,app,-360.35,0.0,0.0,Bengaluru,Bengaluru,2026-08-30 23:19:39,2026-08-30T23:19:39+05:30
+O0212348-R,86021,exact_duplicate_refund_record,1,app,-535.41,0.0,0.0,Hyderabad,Hyderabad,2026-10-12 06:55:27,2026-10-12T06:55:27+05:30
+O0212348-R,239648,exact_duplicate_refund_record,1,app,-535.41,0.0,0.0,Hyderabad,Hyderabad,2026-10-12 06:55:27,2026-10-12T06:55:27+05:30
+O0232703-R,88396,exact_duplicate_refund_record,1,app,-357.9,0.0,0.0,Mumbai,Mumbai,2026-10-25 15:27:48,2026-10-25T15:27:48+05:30
+O0232703-R,291786,exact_duplicate_refund_record,1,app,-357.9,0.0,0.0,Mumbai,Mumbai,2026-10-25 15:27:48,2026-10-25T15:27:48+05:30
+O0221860-R,88856,normalized_same_refund_event,1,app,-483.45,0.0,0.0,Bombay,Mumbai,2026-10-25 22:38:15,2026-10-25T22:38:15+05:30
+O0221860-R,272560,normalized_same_refund_event,1,app,-483.45,0.0,0.0,Mumbai,Mumbai,2026-10-25 22:38:15,2026-10-25T22:38:15+05:30
+O0295869-R,89800,exact_duplicate_refund_record,1,app,-347.31,0.0,0.0,Bengaluru,Bengaluru,2026-11-12 00:07:58,2026-11-12T00:07:58+05:30
+O0295869-R,252206,exact_duplicate_refund_record,1,app,-347.31,0.0,0.0,Bengaluru,Bengaluru,2026-11-12 00:07:58,2026-11-12T00:07:58+05:30
+O0244619-R,93286,normalized_same_refund_event,1,app,-251.96,0.0,0.0,Bangalore,Bengaluru,2026-10-29 20:48:52,2026-10-29T20:48:52+05:30
+O0244619-R,335515,normalized_same_refund_event,1,app,-251.96,0.0,0.0,Bengaluru,Bengaluru,2026-10-29 20:48:52,2026-10-29T20:48:52+05:30
+O0310140-R,95392,normalized_same_refund_event,1,app,-379.79,0.0,0.0,Bengaluru,Bengaluru,2026-11-21 15:50:22,2026-11-21T15:50:22+05:30
+O0310140-R,277423,normalized_same_refund_event,1,legacy_pos,-379.79,0.0,0.0,Bengaluru,Bengaluru,2026-11-21T10:20:22Z,2026-11-21T15:50:22+05:30
+O0202068-R,99795,exact_duplicate_refund_record,1,legacy_pos,-392.6,0.0,0.0,gurugram,Gurugram,2026-10-14T11:04:42Z,2026-10-14T16:34:42+05:30
+O0202068-R,216518,exact_duplicate_refund_record,1,legacy_pos,-392.6,0.0,0.0,gurugram,Gurugram,2026-10-14T11:04:42Z,2026-10-14T16:34:42+05:30
+O0127363-R,99803,exact_duplicate_refund_record,1,app,-500.61,0.0,0.0,BLR,Bengaluru,2026-09-17 05:54:58,2026-09-17T05:54:58+05:30
+O0127363-R,262371,exact_duplicate_refund_record,1,app,-500.61,0.0,0.0,BLR,Bengaluru,2026-09-17 05:54:58,2026-09-17T05:54:58+05:30
+O0013109-R,100726,normalized_same_refund_event,1,legacy_pos,-178.48,0.0,0.0,Bengaluru,Bengaluru,2026-08-06T11:29:06Z,2026-08-06T16:59:06+05:30
+O0013109-R,104520,normalized_same_refund_event,1,app,-178.48,0.0,0.0,Bangalore,Bengaluru,2026-08-06 16:59:06,2026-08-06T16:59:06+05:30
+O0129186-R,100834,normalized_same_refund_event,1,legacy_pos,-623.52,0.0,0.0,Gurugram,Gurugram,2026-09-27T21:48:55Z,2026-09-28T03:18:55+05:30
+O0129186-R,268695,normalized_same_refund_event,1,app,-623.52,0.0,0.0,Gurugram,Gurugram,2026-09-28 03:18:55,2026-09-28T03:18:55+05:30
+O0250558-R,101562,normalized_same_refund_event,1,legacy_pos,-221.22,0.0,0.0,BLR,Bengaluru,2026-10-31T18:56:48Z,2026-11-01T00:26:48+05:30
+O0250558-R,221420,normalized_same_refund_event,1,app,-221.22,0.0,0.0,Bengaluru,Bengaluru,2026-11-01 00:26:48,2026-11-01T00:26:48+05:30
+O0165500-R,103707,normalized_same_refund_event,1,app,-97.12,0.0,0.0,Gurgaon,Gurugram,2026-10-01 08:12:24,2026-10-01T08:12:24+05:30
+O0165500-R,247258,normalized_same_refund_event,1,legacy_pos,-97.12,0.0,0.0,gurugram,Gurugram,2026-10-01T02:42:24Z,2026-10-01T08:12:24+05:30
+O0202914-R,105031,normalized_same_refund_event,1,legacy_pos,-335.86,0.0,0.0,Bengaluru,Bengaluru,2026-10-14T20:02:51Z,2026-10-15T01:32:51+05:30
+O0202914-R,330617,normalized_same_refund_event,1,app,-335.86,0.0,0.0,Bengaluru,Bengaluru,2026-10-15 01:32:51,2026-10-15T01:32:51+05:30
+O0033062-R,105361,exact_duplicate_refund_record,1,legacy_pos,-489.67,0.0,0.0,Gurugram,Gurugram,2026-08-14T18:20:29Z,2026-08-14T23:50:29+05:30
+O0033062-R,291624,exact_duplicate_refund_record,1,legacy_pos,-489.67,0.0,0.0,Gurugram,Gurugram,2026-08-14T18:20:29Z,2026-08-14T23:50:29+05:30
+O0288190-R,106208,exact_duplicate_refund_record,1,app,-101.97,0.0,0.0,Mumbai,Mumbai,2026-11-10 04:21:31,2026-11-10T04:21:31+05:30
+O0288190-R,113400,exact_duplicate_refund_record,1,app,-101.97,0.0,0.0,Mumbai,Mumbai,2026-11-10 04:21:31,2026-11-10T04:21:31+05:30
+O0282703-R,113613,exact_duplicate_refund_record,1,app,-434.21,0.0,0.0,Gurugram,Gurugram,2026-11-15 01:43:46,2026-11-15T01:43:46+05:30
+O0282703-R,308118,exact_duplicate_refund_record,1,app,-434.21,0.0,0.0,Gurugram,Gurugram,2026-11-15 01:43:46,2026-11-15T01:43:46+05:30
+O0312439-R,119488,normalized_same_refund_event,1,app,-614.11,0.0,0.0,Bombay,Mumbai,2026-11-19 04:15:47,2026-11-19T04:15:47+05:30
+O0312439-R,268078,normalized_same_refund_event,1,app,-614.11,0.0,0.0,mumbai,Mumbai,2026-11-19 04:15:47,2026-11-19T04:15:47+05:30
+O0236719-R,123171,normalized_same_refund_event,1,app,-154.87,0.0,0.0,Gurugram,Gurugram,2026-10-22 09:24:04,2026-10-22T09:24:04+05:30
+O0236719-R,255309,normalized_same_refund_event,1,app,-154.87,0.0,0.0,Gurgaon,Gurugram,2026-10-22 09:24:04,2026-10-22T09:24:04+05:30
+O0284053-R,125217,normalized_same_refund_event,1,legacy_pos,-218.04,0.0,0.0,Hyd,Hyderabad,2026-11-14T19:59:38Z,2026-11-15T01:29:38+05:30
+O0284053-R,219796,normalized_same_refund_event,1,legacy_pos,-218.04,0.0,0.0,Hyderabad,Hyderabad,2026-11-14T19:59:38Z,2026-11-15T01:29:38+05:30
+O0029212-R,125670,normalized_same_refund_event,1,legacy_pos,-408.1,0.0,0.0,Bengaluru,Bengaluru,2026-08-11T13:58:07Z,2026-08-11T19:28:07+05:30
+O0029212-R,285527,normalized_same_refund_event,1,app,-408.1,0.0,0.0,Bengaluru,Bengaluru,2026-08-11 19:28:07,2026-08-11T19:28:07+05:30
+O0142398-R,127870,normalized_same_refund_event,1,app,-201.28,0.0,0.0,Gurugram,Gurugram,2026-09-23 21:39:44,2026-09-23T21:39:44+05:30
+O0142398-R,316107,normalized_same_refund_event,1,legacy_pos,-201.28,0.0,0.0,Gurugram,Gurugram,2026-09-23T16:09:44Z,2026-09-23T21:39:44+05:30
+O0228864-R,132044,exact_duplicate_refund_record,1,app,-264.49,0.0,0.0,Bengaluru,Bengaluru,2026-10-24 02:05:17,2026-10-24T02:05:17+05:30
+O0228864-R,230755,exact_duplicate_refund_record,1,app,-264.49,0.0,0.0,Bengaluru,Bengaluru,2026-10-24 02:05:17,2026-10-24T02:05:17+05:30
+O0190779-R,135614,normalized_same_refund_event,1,app,-95.31,0.0,0.0,hyderabad ,Hyderabad,2026-10-11 07:15:57,2026-10-11T07:15:57+05:30
+O0190779-R,214386,normalized_same_refund_event,1,app,-95.31,0.0,0.0,Hyd,Hyderabad,2026-10-11 07:15:57,2026-10-11T07:15:57+05:30
+O0247784-R,139782,normalized_same_refund_event,1,app,-266.31,0.0,0.0,bengaluru ,Bengaluru,2026-10-31 17:03:43,2026-10-31T17:03:43+05:30
+O0247784-R,224190,normalized_same_refund_event,1,app,-266.31,0.0,0.0,Bangalore,Bengaluru,2026-10-31 17:03:43,2026-10-31T17:03:43+05:30
+O0039344-R,140630,normalized_same_refund_event,1,legacy_pos,-350.76,0.0,0.0,Gurugram,Gurugram,2026-08-20T20:00:11Z,2026-08-21T01:30:11+05:30
+O0039344-R,301406,normalized_same_refund_event,1,app,-350.76,0.0,0.0,Gurugram,Gurugram,2026-08-21 01:30:11,2026-08-21T01:30:11+05:30
+O0081290-R,141207,normalized_same_refund_event,1,legacy_pos,-207.5,0.0,0.0,Hyderabad,Hyderabad,2026-09-04T21:40:26Z,2026-09-05T03:10:26+05:30
+O0081290-R,303093,normalized_same_refund_event,1,app,-207.5,0.0,0.0,Hyderabad,Hyderabad,2026-09-05 03:10:26,2026-09-05T03:10:26+05:30
+O0309344-R,145339,normalized_same_refund_event,1,app,-545.05,0.0,0.0,Mumbai,Mumbai,2026-11-17 20:33:57,2026-11-17T20:33:57+05:30
+O0309344-R,303437,normalized_same_refund_event,1,app,-545.05,0.0,0.0,mumbai,Mumbai,2026-11-17 20:33:57,2026-11-17T20:33:57+05:30
+O0027190-R,145354,exact_duplicate_refund_record,1,legacy_pos,-528.77,0.0,0.0,Bengaluru,Bengaluru,2026-08-15T00:15:37Z,2026-08-15T05:45:37+05:30
+O0027190-R,225603,exact_duplicate_refund_record,1,legacy_pos,-528.77,0.0,0.0,Bengaluru,Bengaluru,2026-08-15T00:15:37Z,2026-08-15T05:45:37+05:30
+O0118957-R,151438,normalized_same_refund_event,1,legacy_pos,-941.81,0.0,0.0,Mumbai,Mumbai,2026-09-14T08:59:02Z,2026-09-14T14:29:02+05:30
+O0118957-R,204064,normalized_same_refund_event,1,app,-941.81,0.0,0.0,Mumbai,Mumbai,2026-09-14 14:29:02,2026-09-14T14:29:02+05:30
+O0175936-R,154582,normalized_same_refund_event,1,legacy_pos,-375.7,0.0,0.0,Mumbai,Mumbai,2026-10-05T18:12:31Z,2026-10-05T23:42:31+05:30
+O0175936-R,183834,normalized_same_refund_event,1,app,-375.7,0.0,0.0,Bombay,Mumbai,2026-10-05 23:42:31,2026-10-05T23:42:31+05:30
+O0303412-R,155951,normalized_same_refund_event,1,legacy_pos,-334.09,0.0,0.0,bengaluru ,Bengaluru,2026-11-14T03:08:47Z,2026-11-14T08:38:47+05:30
+O0303412-R,240112,normalized_same_refund_event,1,app,-334.09,0.0,0.0,Bengaluru,Bengaluru,2026-11-14 08:38:47,2026-11-14T08:38:47+05:30
+O0297245-R,158625,normalized_same_refund_event,1,legacy_pos,-110.38,0.0,0.0,Gurugram,Gurugram,2026-11-12T20:53:56Z,2026-11-13T02:23:56+05:30
+O0297245-R,187427,normalized_same_refund_event,1,app,-110.38,0.0,0.0,Gurgaon,Gurugram,2026-11-13 02:23:56,2026-11-13T02:23:56+05:30
+O0167384-R,161039,normalized_same_refund_event,1,app,-90.94,0.0,0.0,Gurgaon,Gurugram,2026-10-03 07:00:23,2026-10-03T07:00:23+05:30
+O0167384-R,165402,normalized_same_refund_event,1,app,-90.94,0.0,0.0,Gurugram,Gurugram,2026-10-03 07:00:23,2026-10-03T07:00:23+05:30
+O0165530-R,162911,exact_duplicate_refund_record,1,app,-223.73,0.0,0.0,Bengaluru,Bengaluru,2026-10-03 07:51:26,2026-10-03T07:51:26+05:30
+O0165530-R,281509,exact_duplicate_refund_record,1,app,-223.73,0.0,0.0,Bengaluru,Bengaluru,2026-10-03 07:51:26,2026-10-03T07:51:26+05:30
+O0024203-R,164639,exact_duplicate_refund_record,1,legacy_pos,-143.18,0.0,0.0,Bengaluru,Bengaluru,2026-08-11T23:07:14Z,2026-08-12T04:37:14+05:30
+O0024203-R,233780,exact_duplicate_refund_record,1,legacy_pos,-143.18,0.0,0.0,Bengaluru,Bengaluru,2026-08-11T23:07:14Z,2026-08-12T04:37:14+05:30
+O0194251-R,164669,exact_duplicate_refund_record,1,app,-273.52,0.0,0.0,Bengaluru,Bengaluru,2026-10-12 18:39:00,2026-10-12T18:39:00+05:30
+O0194251-R,286921,exact_duplicate_refund_record,1,app,-273.52,0.0,0.0,Bengaluru,Bengaluru,2026-10-12 18:39:00,2026-10-12T18:39:00+05:30
+O0285017-R,166541,normalized_same_refund_event,1,legacy_pos,-688.47,0.0,0.0,Gurgaon,Gurugram,2026-11-11T16:37:27Z,2026-11-11T22:07:27+05:30
+O0285017-R,209856,normalized_same_refund_event,1,app,-688.47,0.0,0.0,Gurugram,Gurugram,2026-11-11 22:07:27,2026-11-11T22:07:27+05:30
+O0053463-R,168670,exact_duplicate_refund_record,1,app,-191.98,0.0,0.0,Bengaluru,Bengaluru,2026-08-18 21:16:34,2026-08-18T21:16:34+05:30
+O0053463-R,297684,exact_duplicate_refund_record,1,app,-191.98,0.0,0.0,Bengaluru,Bengaluru,2026-08-18 21:16:34,2026-08-18T21:16:34+05:30
+O0083033-R,169358,normalized_same_refund_event,1,app,-215.52,0.0,0.0,Hyderabad,Hyderabad,2026-09-03 22:17:29,2026-09-03T22:17:29+05:30
+O0083033-R,315102,normalized_same_refund_event,1,legacy_pos,-215.52,0.0,0.0,Hyd,Hyderabad,2026-09-03T16:47:29Z,2026-09-03T22:17:29+05:30
+O0256736-R,171960,exact_duplicate_refund_record,1,app,-703.69,0.0,0.0,Bengaluru,Bengaluru,2026-10-29 08:34:35,2026-10-29T08:34:35+05:30
+O0256736-R,312803,exact_duplicate_refund_record,1,app,-703.69,0.0,0.0,Bengaluru,Bengaluru,2026-10-29 08:34:35,2026-10-29T08:34:35+05:30
+O0306647-R,172297,exact_duplicate_refund_record,1,app,-279.25,0.0,0.0,Mumbai,Mumbai,2026-11-20 23:37:56,2026-11-20T23:37:56+05:30
+O0306647-R,322029,exact_duplicate_refund_record,1,app,-279.25,0.0,0.0,Mumbai,Mumbai,2026-11-20 23:37:56,2026-11-20T23:37:56+05:30
+O0193877-R,180724,normalized_same_refund_event,1,app,-297.41,0.0,0.0,Gurgaon,Gurugram,2026-10-17 13:32:43,2026-10-17T13:32:43+05:30
+O0193877-R,233536,normalized_same_refund_event,1,app,-297.41,0.0,0.0,Gurugram,Gurugram,2026-10-17 13:32:43,2026-10-17T13:32:43+05:30
+O0082605-R,182937,exact_duplicate_refund_record,1,legacy_pos,-143.45,0.0,0.0,Bengaluru,Bengaluru,2026-09-02T21:48:10Z,2026-09-03T03:18:10+05:30
+O0082605-R,262714,exact_duplicate_refund_record,1,legacy_pos,-143.45,0.0,0.0,Bengaluru,Bengaluru,2026-09-02T21:48:10Z,2026-09-03T03:18:10+05:30
+O0142535-R,189081,normalized_same_refund_event,1,legacy_pos,-301.22,0.0,0.0,Gurgaon,Gurugram,2026-09-26T09:30:16Z,2026-09-26T15:00:16+05:30
+O0142535-R,321283,normalized_same_refund_event,1,app,-301.22,0.0,0.0,Gurugram,Gurugram,2026-09-26 15:00:16,2026-09-26T15:00:16+05:30
+O0024493-R,191896,normalized_same_refund_event,1,legacy_pos,-105.23,0.0,0.0,Bengaluru,Bengaluru,2026-08-13T19:39:18Z,2026-08-14T01:09:18+05:30
+O0024493-R,253222,normalized_same_refund_event,1,app,-105.23,0.0,0.0,Bengaluru,Bengaluru,2026-08-14 01:09:18,2026-08-14T01:09:18+05:30
+O0201189-R,199145,exact_duplicate_refund_record,1,app,-114.86,0.0,0.0,Bengaluru,Bengaluru,2026-10-18 20:00:38,2026-10-18T20:00:38+05:30
+O0201189-R,325283,exact_duplicate_refund_record,1,app,-114.86,0.0,0.0,Bengaluru,Bengaluru,2026-10-18 20:00:38,2026-10-18T20:00:38+05:30
+O0263286-R,203259,normalized_same_refund_event,1,app,-108.73,0.0,0.0,Bengaluru,Bengaluru,2026-11-06 12:50:33,2026-11-06T12:50:33+05:30
+O0263286-R,319563,normalized_same_refund_event,1,legacy_pos,-108.73,0.0,0.0,Bengaluru,Bengaluru,2026-11-06T07:20:33Z,2026-11-06T12:50:33+05:30
+O0244664-R,215146,exact_duplicate_refund_record,1,legacy_pos,-433.46,0.0,0.0,Bengaluru,Bengaluru,2026-10-26T17:20:40Z,2026-10-26T22:50:40+05:30
+O0244664-R,276728,exact_duplicate_refund_record,1,legacy_pos,-433.46,0.0,0.0,Bengaluru,Bengaluru,2026-10-26T17:20:40Z,2026-10-26T22:50:40+05:30
+O0159549-R,216508,exact_duplicate_refund_record,1,app,-777.57,0.0,0.0,Hyderabad,Hyderabad,2026-10-03 13:25:34,2026-10-03T13:25:34+05:30
+O0159549-R,325412,exact_duplicate_refund_record,1,app,-777.57,0.0,0.0,Hyderabad,Hyderabad,2026-10-03 13:25:34,2026-10-03T13:25:34+05:30
+O0218715-R,220550,normalized_same_refund_event,1,legacy_pos,-242.79,0.0,0.0,Gurugram,Gurugram,2026-10-19T14:57:06Z,2026-10-19T20:27:06+05:30
+O0218715-R,337128,normalized_same_refund_event,1,app,-242.79,0.0,0.0,Gurugram,Gurugram,2026-10-19 20:27:06,2026-10-19T20:27:06+05:30
+O0181918-R,222396,normalized_same_refund_event,1,app,-183.88,0.0,0.0,Gurugram,Gurugram,2026-10-06 14:31:04,2026-10-06T14:31:04+05:30
+O0181918-R,282012,normalized_same_refund_event,1,legacy_pos,-183.88,0.0,0.0,Gurgaon,Gurugram,2026-10-06T09:01:04Z,2026-10-06T14:31:04+05:30
+O0121791-R,222980,exact_duplicate_refund_record,1,app,-581.53,0.0,0.0,Gurugram,Gurugram,2026-09-14 15:30:17,2026-09-14T15:30:17+05:30
+O0121791-R,233806,exact_duplicate_refund_record,1,app,-581.53,0.0,0.0,Gurugram,Gurugram,2026-09-14 15:30:17,2026-09-14T15:30:17+05:30
+O0249374-R,224908,normalized_same_refund_event,1,app,-69.49,0.0,0.0,Gurugram,Gurugram,2026-10-30 15:32:27,2026-10-30T15:32:27+05:30
+O0249374-R,284933,normalized_same_refund_event,1,app,-69.49,0.0,0.0,gurugram,Gurugram,2026-10-30 15:32:27,2026-10-30T15:32:27+05:30
+O0260112-R,231811,normalized_same_refund_event,1,legacy_pos,-254.96,0.0,0.0,bengaluru ,Bengaluru,2026-11-05T21:17:21Z,2026-11-06T02:47:21+05:30
+O0260112-R,304651,normalized_same_refund_event,1,legacy_pos,-254.96,0.0,0.0,Bengaluru,Bengaluru,2026-11-05T21:17:21Z,2026-11-06T02:47:21+05:30
+O0262460-R,233072,normalized_same_refund_event,1,legacy_pos,-346.41,0.0,0.0,Hyderabad,Hyderabad,2026-11-06T18:39:04Z,2026-11-07T00:09:04+05:30
+O0262460-R,284200,normalized_same_refund_event,1,app,-346.41,0.0,0.0,hyderabad ,Hyderabad,2026-11-07 00:09:04,2026-11-07T00:09:04+05:30
+O0047338-R,234111,exact_duplicate_refund_record,1,app,-842.45,0.0,0.0,Bengaluru,Bengaluru,2026-08-24 05:14:23,2026-08-24T05:14:23+05:30
+O0047338-R,257096,exact_duplicate_refund_record,1,app,-842.45,0.0,0.0,Bengaluru,Bengaluru,2026-08-24 05:14:23,2026-08-24T05:14:23+05:30
+O0304235-R,241441,normalized_same_refund_event,1,legacy_pos,-148.64,0.0,0.0,Bombay,Mumbai,2026-11-17T20:49:51Z,2026-11-18T02:19:51+05:30
+O0304235-R,320340,normalized_same_refund_event,1,legacy_pos,-148.64,0.0,0.0,Mumbai,Mumbai,2026-11-17T20:49:51Z,2026-11-18T02:19:51+05:30
+O0238119-R,246906,normalized_same_refund_event,1,app,-306.81,0.0,0.0,Mumbai,Mumbai,2026-10-27 04:38:44,2026-10-27T04:38:44+05:30
+O0238119-R,319546,normalized_same_refund_event,1,legacy_pos,-306.81,0.0,0.0,Mumbai,Mumbai,2026-10-26T23:08:44Z,2026-10-27T04:38:44+05:30
+O0147715-R,248061,normalized_same_refund_event,1,app,-227.08,0.0,0.0,Mumbai,Mumbai,2026-10-05 00:16:46,2026-10-05T00:16:46+05:30
+O0147715-R,248565,normalized_same_refund_event,1,app,-227.08,0.0,0.0,mumbai,Mumbai,2026-10-05 00:16:46,2026-10-05T00:16:46+05:30
+O0067446-R,249955,normalized_same_refund_event,1,app,-511.43,0.0,0.0,Bengaluru,Bengaluru,2026-08-29 02:02:59,2026-08-29T02:02:59+05:30
+O0067446-R,276052,normalized_same_refund_event,1,legacy_pos,-511.43,0.0,0.0,Bengaluru,Bengaluru,2026-08-28T20:32:59Z,2026-08-29T02:02:59+05:30
+O0017580-R,253213,normalized_same_refund_event,1,legacy_pos,-359.43,0.0,0.0,mumbai,Mumbai,2026-08-08T19:35:29Z,2026-08-09T01:05:29+05:30
+O0017580-R,269436,normalized_same_refund_event,1,legacy_pos,-359.43,0.0,0.0,Mumbai,Mumbai,2026-08-08T19:35:29Z,2026-08-09T01:05:29+05:30
+O0191794-R,254473,normalized_same_refund_event,1,app,-416.63,0.0,0.0,gurugram,Gurugram,2026-10-10 07:02:02,2026-10-10T07:02:02+05:30
+O0191794-R,304260,normalized_same_refund_event,1,app,-416.63,0.0,0.0,Gurgaon,Gurugram,2026-10-10 07:02:02,2026-10-10T07:02:02+05:30
+O0222423-R,258470,exact_duplicate_refund_record,1,app,-537.0,0.0,0.0,Bengaluru,Bengaluru,2026-10-26 02:13:37,2026-10-26T02:13:37+05:30
+O0222423-R,282969,exact_duplicate_refund_record,1,app,-537.0,0.0,0.0,Bengaluru,Bengaluru,2026-10-26 02:13:37,2026-10-26T02:13:37+05:30
+O0046526-R,259043,normalized_same_refund_event,1,app,-609.13,0.0,0.0,Gurugram,Gurugram,2026-08-18 21:41:24,2026-08-18T21:41:24+05:30
+O0046526-R,324227,normalized_same_refund_event,1,legacy_pos,-609.13,0.0,0.0,Gurgaon,Gurugram,2026-08-18T16:11:24Z,2026-08-18T21:41:24+05:30
+O0076044-R,264727,exact_duplicate_refund_record,1,legacy_pos,-263.2,0.0,0.0,Mumbai,Mumbai,2026-09-03T22:54:40Z,2026-09-04T04:24:40+05:30
+O0076044-R,336519,exact_duplicate_refund_record,1,legacy_pos,-263.2,0.0,0.0,Mumbai,Mumbai,2026-09-03T22:54:40Z,2026-09-04T04:24:40+05:30
+O0082444-R,265862,exact_duplicate_refund_record,1,app,-220.11,0.0,0.0,Bengaluru,Bengaluru,2026-09-06 00:23:41,2026-09-06T00:23:41+05:30
+O0082444-R,292864,exact_duplicate_refund_record,1,app,-220.11,0.0,0.0,Bengaluru,Bengaluru,2026-09-06 00:23:41,2026-09-06T00:23:41+05:30
+O0056380-R,266091,normalized_same_refund_event,1,app,-200.45,0.0,0.0,Bengaluru,Bengaluru,2026-08-24 12:48:51,2026-08-24T12:48:51+05:30
+O0056380-R,337827,normalized_same_refund_event,1,app,-200.45,0.0,0.0,Bangalore,Bengaluru,2026-08-24 12:48:51,2026-08-24T12:48:51+05:30
+O0108770-R,266609,normalized_same_refund_event,1,legacy_pos,-607.3,0.0,0.0,Bengaluru,Bengaluru,2026-09-09T09:05:35Z,2026-09-09T14:35:35+05:30
+O0108770-R,267999,normalized_same_refund_event,1,app,-607.3,0.0,0.0,bengaluru ,Bengaluru,2026-09-09 14:35:35,2026-09-09T14:35:35+05:30
+O0269471-R,279484,normalized_same_refund_event,1,legacy_pos,-240.33,0.0,0.0,mumbai,Mumbai,2026-11-02T12:14:26Z,2026-11-02T17:44:26+05:30
+O0269471-R,283186,normalized_same_refund_event,1,app,-240.33,0.0,0.0,Bombay,Mumbai,2026-11-02 17:44:26,2026-11-02T17:44:26+05:30
+O0157570-R,284436,normalized_same_refund_event,1,legacy_pos,-229.21,0.0,0.0,Bengaluru,Bengaluru,2026-09-30T22:44:34Z,2026-10-01T04:14:34+05:30
+O0157570-R,289416,normalized_same_refund_event,1,app,-229.21,0.0,0.0,Bengaluru,Bengaluru,2026-10-01 04:14:34,2026-10-01T04:14:34+05:30
+O0183800-R,331992,normalized_same_refund_event,1,app,-234.4,0.0,0.0,gurugram,Gurugram,2026-10-09 01:22:15,2026-10-09T01:22:15+05:30
+O0183800-R,337930,normalized_same_refund_event,1,legacy_pos,-234.4,0.0,0.0,Gurgaon,Gurugram,2026-10-08T19:52:15Z,2026-10-09T01:22:15+05:30
